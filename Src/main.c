@@ -21,19 +21,21 @@
 #include "gpio.h"
 #include "delay.h"
 
-#define DELAY 1000000
-#define LED_PIN PIN_7
+#define DELAY 		1000
+#define LED_PIN 	PIN_7
 
 int main(void)
 {
 	enable_gpio_clock(LCD_GPIOE);
 	LCD_SET_MODER_PINE(LCD_GENERAL_PUR_MODE,PIN_7);
+	systick_init();
+	dwt_init();
 
     /* Loop forever */
 	for(;;){
 		PIN_Set_GPIOE(LED_PIN);
-		simple_wait(DELAY);
+		delay_us(DELAY);
 		PIN_Reset_GPIOE(LED_PIN);
-		simple_wait(DELAY);
+		delay_us(DELAY);
 	}
 }

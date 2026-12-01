@@ -28,6 +28,7 @@ void PIN_Set_GPIOE(uint32_t PINx ){  // pin 7
 	if(PINx >15){
 		return;
 	}
+	/* BSRR write only hai or ODR is used to see the state */
 	LCD_GPIOE_BSRR = (1UL<<PINx);
 }
 

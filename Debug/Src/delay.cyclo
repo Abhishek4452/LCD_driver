@@ -1,1 +1,7 @@
-../Src/delay.c:10:6:simple_wait	2
+../Src/delay.c:14:6:SysTick_Handler	1
+../Src/delay.c:17:10:get_tick	1
+../Src/delay.c:21:6:delay_ms	2
+../Src/delay.c:29:6:systick_init	1
+../Src/delay.c:41:6:simple_wait	2
+../Src/delay.c:48:6:dwt_init	1
+../Src/delay.c:54:6:delay_us	2

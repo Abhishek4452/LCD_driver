@@ -58,8 +58,33 @@
 #define PIN_14	14UL
 #define PIN_15	15UL
 
+/* clock config  sysTick  */
+#define LCD_SYSTICK 	0xE000E010 /* ARM CORTEX M4 manual*/
+#define LCD_RCC_CR_OFFSET  0x00
+#define LCD_RCC_CR 		((LCD_SYSTICK+LCD_RCC_CR_OFFSET)
+/*Set and cleared by hardware to indicate which clock source is used as the system clock. */
+#define SWS_HSI			0x0UL   /* HSI OSCILLATOR*/
+#define SWS_HSE			0x1UL   /* HSE OSCILLATOR*/
+#define SWS_PLL			0x2UL	/* PLL OSCILLATOR*/
 
+/* systick contol ARM CORTEX M4 manual */
+#define STK_CTRL 	(*(volatile uint32_t*)(0xE000E010)) /* RW */
+#define STK_LOAD 	(*(volatile uint32_t*)(0xE000E014)) /* RW */
+#define STK_VAL 	(*(volatile uint32_t*)(0xE000E018)) /* RW */
+#define STK_CALIB	(*(volatile uint32_t*)(0xE000E01C)) /* RO */
+#define STK_ENABLE		0UL
+#define STK_TICKINT		1UL
+#define STK_CLKSOURCE	2UL
 
+/* clock  */
+#define CLK 		16000000
 
+/* DWT   Data Watchpoint and Trace Unit */
+#define DWT_CTRL		 	(*(volatile uint32_t*)(0xE0001000))
+#define DWT_CYCCNT			(*(volatile uint32_t*)(0xE0001004))
+#define DEMCR				(*(volatile uint32_t*)(0xE000EDFC))  //Debug Exception and Monitor Control Register
+
+#define DEMCR_TRCENA				24UL
+#define DWT_CYCCNTENA 				0UL
 
 #endif /* REGS_H_ */
