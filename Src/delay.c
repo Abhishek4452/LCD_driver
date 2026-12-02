@@ -39,9 +39,7 @@ void systick_init(void){
 
 
 void simple_wait(uint32_t delay){
-	for(volatile uint32_t i=0;i<delay;i++){
-
-	}
+	for(volatile uint32_t i=0;i<delay;i++);
 }
 
 /* delay us used for the lCD */

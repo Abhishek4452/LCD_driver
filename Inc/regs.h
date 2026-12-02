@@ -1,6 +1,6 @@
 /*
  * regs.h
- *
+ * DESCRIPTION : IT CONTAIN THE GENERIC REGISTER
  *  Created on: 22-Nov-2026
  *      Author: abhishek
  */
@@ -86,5 +86,15 @@
 
 #define DEMCR_TRCENA				24UL
 #define DWT_CYCCNTENA 				0UL
+
+
+
+
+
+
+
+
+
+
 
 #endif /* REGS_H_ */

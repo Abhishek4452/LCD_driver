@@ -1,0 +1,2 @@
+../Src/lcd.c:16:6:lcd_gpio_init	1
+../Src/lcd.c:37:6:lcd_pulse_enable	1

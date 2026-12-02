@@ -3,5 +3,5 @@
 ../Src/delay.c:21:6:delay_ms	24	static
 ../Src/delay.c:29:6:systick_init	16	static
 ../Src/delay.c:41:6:simple_wait	24	static
-../Src/delay.c:48:6:dwt_init	4	static
-../Src/delay.c:54:6:delay_us	24	static
+../Src/delay.c:46:6:dwt_init	4	static
+../Src/delay.c:52:6:delay_us	24	static
