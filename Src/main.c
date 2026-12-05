@@ -30,14 +30,30 @@ int main(void)
 
 
 	systick_init();  // FOR THE DELAY
-	lcd_gpio_init(); // THIS IS NECCESSARY FOR COMMUNICATING
 	dwt_init();
-	lcd_pulse_enable(); // this is needed in order to latch the data
+	lcd_gpio_init(); // THIS IS NECCESSARY FOR COMMUNICATING
+
+
+
     /* Loop forever */
 	for(;;){
-		for(uint8_t i=0 ; i<16; i++){
-			lcd_write_nibble(i);
+//		for(uint8_t i=0 ; i<16; i++){
+//			lcd_write_nibble(i);
+//			delay_ms(500);
+
+//		}
+		lcd_command(0xA5);
 			delay_ms(500);
-		}
+			lcd_data(0xA5);
+			delay_ms(500);
+			lcd_send_byte(0xA,0);
+
+			delay_ms(500);
+			lcd_write_nibble(0xA >> 4);
+			delay_ms(500);
+			lcd_write_nibble(0x1A & 0x0F);
+			delay_ms(500);
+
+
 	}
 }

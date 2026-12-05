@@ -34,7 +34,7 @@ void lcd_gpio_init(void){
 
 }
 
-void lcd_pulse_enable(void){
+void lcd_pulse_enable(void){   // this one is the ENABLE PIN SET -:> reset
 	/* latch the data during the falling edge of the 'E' pin   */
 
 		PIN_Set_GPIOE(LCD_E);
@@ -59,9 +59,23 @@ void lcd_write_nibble(uint8_t nibble){
  */
 }
 
+void lcd_send_byte(uint8_t byte, uint8_t rs){
 
-
-
+	if(rs > 0){
+		PIN_Set_GPIOE(LCD_RS);
+	}
+	else{
+		PIN_Reset_GPIOE(LCD_RS);
+	}
+ lcd_write_nibble(byte >>4);
+ lcd_write_nibble(byte & 0x0F);
+}
+void lcd_command(uint8_t cmd){
+	lcd_send_byte(cmd, 0);
+}
+void lcd_data(uint8_t data){
+	lcd_send_byte(data, 1);
+}
 
 
 

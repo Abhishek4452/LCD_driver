@@ -1,3 +1,6 @@
 ../Src/lcd.c:16:6:lcd_gpio_init	8	static
 ../Src/lcd.c:37:6:lcd_pulse_enable	8	static
 ../Src/lcd.c:46:6:lcd_write_nibble	32	static
+../Src/lcd.c:62:6:lcd_send_byte	16	static
+../Src/lcd.c:73:6:lcd_command	16	static
+../Src/lcd.c:76:6:lcd_data	16	static

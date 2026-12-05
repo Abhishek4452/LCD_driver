@@ -13,6 +13,7 @@
 /* defined the LCD DISPLAY PINS */
 #define LCD_RS	 PIN_12
 #define LCD_E	 PIN_13
+// RW always stays on the GND
 #define LCD_D4	 PIN_8
 #define LCD_D5	 PIN_9
 #define LCD_D6	 PIN_10
