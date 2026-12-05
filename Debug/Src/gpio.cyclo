@@ -1,4 +1,4 @@
 ../Src/gpio.c:11:6:enable_gpio_clock	2
 ../Src/gpio.c:18:6:LCD_SET_MODER_PINE	3
-../Src/gpio.c:27:6:PIN_Set_GPIOE	2
-../Src/gpio.c:35:6:PIN_Reset_GPIOE	2
+../Src/gpio.c:26:6:PIN_Set_GPIOE	2
+../Src/gpio.c:34:6:PIN_Reset_GPIOE	2

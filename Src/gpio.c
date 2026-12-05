@@ -21,7 +21,6 @@ void LCD_SET_MODER_PINE(uint32_t MODE,uint32_t PINx){
 	}
 	LCD_GPIOE_MODER &= ~(0x3UL<<(PINx*2)); // reset the pin
 	LCD_GPIOE_MODER |= (MODE<<(PINx*2)); // set the pin
-
 }
 
 void PIN_Set_GPIOE(uint32_t PINx ){  // pin 7

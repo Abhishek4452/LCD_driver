@@ -35,7 +35,9 @@ int main(void)
 	lcd_pulse_enable(); // this is needed in order to latch the data
     /* Loop forever */
 	for(;;){
-		lcd_pulse_enable();
-		delay_us(10);
+		for(uint8_t i=0 ; i<16; i++){
+			lcd_write_nibble(i);
+			delay_ms(500);
+		}
 	}
 }
